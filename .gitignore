@@ -1,0 +1,17 @@
+node_modules/
+.php/
+php/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+.env
+*.exe
+*.dll
+*.pak
+*.bin
+OCP_GPP-win32-x64/chrome_*
+OCP_GPP-win32-x64/locales/
+OCP_GPP-win32-x64/swiftshader/
+OCP_GPP-win32-x64/resources/app/node_modules/
+OCP_GPP-win32-x64/resources/app/php/

@@ -1,0 +1,15 @@
+{
+    "name": "ocp-gestion-projet",
+    "version": "1.0.0",
+    "description": "OCP Gestion de Projet - Application de gestion de projets et tâches",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron ."
+    },
+    "dependencies": {
+        "php-server-manager": "^1.0.0"
+    },
+    "devDependencies": {
+        "electron": "^13.6.9"
+    }
+}
