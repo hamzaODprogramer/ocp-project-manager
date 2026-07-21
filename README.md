@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="src/images/logo_h.png" alt="OCP" height="64" />
 
   # OCP Gestion de Projet
 
