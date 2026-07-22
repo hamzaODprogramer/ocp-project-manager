@@ -9,7 +9,7 @@ CREATE TABLE admin (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 INSERT INTO admin (username, password, email) VALUES
-('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin@ocp.ma');
+('admin', '......', '.......');
 
 CREATE TABLE ville (
     id_ville INT AUTO_INCREMENT PRIMARY KEY,
